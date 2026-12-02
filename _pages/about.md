@@ -23,7 +23,7 @@ I am Professor in the Computer Engineering program at the [Federal Rural Univers
 
 I am member of the [Software Testing and Analysis Research (STAR)](https://github.com/STAR-RG) group, where I have helped build [Shaker](https://star-rg.github.io/shaker), which adds noise to the machine to expose concurrency-related flaky tests faster; [Shipwright](https://github.com/STAR-RG/shipwright), for Dockerfile repair; and [PASTE](https://github.com/STAR-RG/paste), for soundy parallelization of test execution. More recently, I have worked on PyMOP, a runtime verification tool for Python, and on cross-OS portability issues in Python projects.
 
-I have served as a reviewer for IEEE Transactions on Software Engineering (TSE), ACM Software Quality Journal (SQJ), and other venues. You can see more on my [services]({{ '/services/' | relative_url }}) page.
+I have served as a reviewer for IEEE Transactions on Software Engineering (TSE), Software Quality Journal (SQJ), and other venues. You can see more on my [services]({{ '/services/' | relative_url }}) page.
 
 <!-- I am happy to talk with anyone interested in software testing, program analysis, or empirical software engineering. -->
 
